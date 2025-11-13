@@ -1,0 +1,7 @@
+variables:
+  - name: Module
+    prompt: "Go module name"
+    default: "example.com/user/project"
+  - name: Description
+    prompt: "Project description"
+    default: "A simple Go library"

@@ -1,0 +1,25 @@
+package main
+
+import (
+	"fmt"
+	"log"
+	"os"
+
+	"{{.Module}}/lib"
+	"github.com/urfave/cli/v2"
+)
+
+func main() {
+	app := &cli.App{
+		Name:  "{{.Module}}",
+		Usage: "{{.Description}}",
+		Action: func(c *cli.Context) error {
+			fmt.Println(lib.Greet("World"))
+			return nil
+		},
+	}
+
+	if err := app.Run(os.Args); err != nil {
+		log.Fatal(err)
+	}
+}

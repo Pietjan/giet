@@ -1,0 +1,8 @@
+package lib
+
+import "fmt"
+
+// Hello returns a greeting.
+func Hello() string {
+	return fmt.Sprintf("Hello from %s!", "{{.Module}}")
+}
